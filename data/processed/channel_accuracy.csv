@@ -1,6 +1,0 @@
-channel_name,wape_pct,bias_pct,largest_cause
-Marketplace A - Seller,23.4,-11.9,CHANNEL_SHIFT
-Marketplace A - Fulfilled,21.9,10.2,STOCK_OUT
-Marketplace B,20.2,9.1,STOCK_OUT
-Quick Commerce B,20.0,5.6,STOCK_OUT
-Quick Commerce A,16.4,5.7,DEMAND_ABOVE_PLAN
