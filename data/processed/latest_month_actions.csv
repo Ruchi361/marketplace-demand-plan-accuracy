@@ -1,0 +1,14 @@
+channel_name,sku_name,planned_units,actual_units,deviation_units,root_cause,next_step
+Marketplace A - Fulfilled,Pasta,1702,901,-801,STOCK_OUT,Supply: check reorder point and open orders
+Marketplace A - Fulfilled,Rolled Oats,692,1433,741,DEMAND_ABOVE_PLAN,"Channel: confirm if the lift will last, then raise the plan"
+Marketplace A - Fulfilled,Lemon Iced Tea,1756,1181,-575,STOCK_OUT,Supply: check reorder point and open orders
+Marketplace A - Seller,Lemon Iced Tea,488,891,403,CHANNEL_SHIFT,"Planning: fix stock on the paired channel, do not raise this plan"
+Marketplace A - Seller,Pasta,554,944,390,CHANNEL_SHIFT,"Planning: fix stock on the paired channel, do not raise this plan"
+Marketplace A - Seller,Herbal Tea,350,702,352,CHANNEL_SHIFT,"Planning: fix stock on the paired channel, do not raise this plan"
+Marketplace B,Lemon Iced Tea,1435,536,-899,STOCK_OUT,Supply: check reorder point and open orders
+Marketplace B,Roasted Almonds,613,277,-336,DEMAND_BELOW_PLAN,"Channel: check price, listing and ads before cutting the plan"
+Quick Commerce A,Fruit Muesli,805,438,-367,DEMAND_BELOW_PLAN,"Channel: check price, listing and ads before cutting the plan"
+Quick Commerce A,Peanut Butter,176,129,-47,DEMAND_BELOW_PLAN,"Channel: check price, listing and ads before cutting the plan"
+Quick Commerce B,Lemon Iced Tea,668,1160,492,DEMAND_ABOVE_PLAN,"Channel: confirm if the lift will last, then raise the plan"
+Quick Commerce B,Cocoa Mix,431,867,436,DEMAND_ABOVE_PLAN,"Channel: confirm if the lift will last, then raise the plan"
+Quick Commerce B,Fruit Muesli,419,254,-165,DEMAND_BELOW_PLAN,"Channel: check price, listing and ads before cutting the plan"

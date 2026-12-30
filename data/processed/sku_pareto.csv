@@ -1,0 +1,21 @@
+error_rank,sku_id,sku_name,error_units,running_share_pct
+1,SKU008,Lemon Iced Tea,10535,8.4
+2,SKU019,Red Lentils,10098,16.4
+3,SKU013,Baked Chips,10004,24.4
+4,SKU018,Pasta,9594,32.0
+5,SKU012,Trail Mix,9102,39.3
+6,SKU016,Sesame Oil,8609,46.1
+7,SKU010,Herbal Tea,8198,52.7
+8,SKU002,Fruit Muesli,7889,58.9
+9,SKU001,Rolled Oats,7530,64.9
+10,SKU005,Corn Flakes,6090,69.8
+11,SKU017,Tomato Paste,5129,73.9
+12,SKU015,Rice Crackers,5094,77.9
+13,SKU011,Roasted Almonds,4796,81.7
+14,SKU007,Filter Coffee,4567,85.4
+15,SKU009,Cocoa Mix,4424,88.9
+16,SKU003,Millet Flakes,3295,91.5
+17,SKU014,Protein Bar,2859,93.8
+18,SKU020,Rock Salt,2697,95.9
+19,SKU006,Green Tea,2672,98.1
+20,SKU004,Peanut Butter,2436,100.0

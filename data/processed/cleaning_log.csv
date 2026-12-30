@@ -1,0 +1,7 @@
+step,row_count
+raw rows,51870
+SKU codes reformatted,300
+rows with unknown SKU removed,25
+repeated or corrected rows removed,140
+clean rows,51705
+clean rows with units missing,60
