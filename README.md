@@ -96,6 +96,8 @@ Lost units = out of stock days × average daily sale on the days when stock was 
 - Plan both Marketplace A sellers together, then split the quantity
 - Check the error at SKU and channel level every month, not only the total
 
+Columns, formulas and choices are explained in [DOCUMENTATION.md](DOCUMENTATION.md).
+
 ## Limitations
 
 - The dataset is made up, so the reasons are cleaner than they would be in real data
